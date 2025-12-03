@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MARS Profile</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+    }
+    /* HEADER */
+    .header {
+        width: 100%;
+        background: #000;
+        padding: 10px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        box-sizing: border-box;
+    }
+    .header img {
+        height: 35px;
+    }
+    .nav {
+        display: flex;
+        gap: 20px;
+    }
+    .nav-btn {
+        background: #fff;
+        padding: 10px 20px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+        font-size: 14px;
+        border: 2px solid transparent;
+        transition: 0.2s ease;
+    }
+    .nav-btn:hover {
+        border-color: #ff7a50;
+    }
+    .profile-img {
+        height: 45px;
+        width: 45px;
+        border-radius: 50%;
+        overflow: hidden;
+        background: #fff;
+    }
+
+    /* CARD CENTER */
+    .center {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-top: 60px;
+    }
+    .card {
+        width: 330px;
+        background: #fff;
+        padding: 30px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+    }
+    .avatar {
+        width: 150px;
+        margin: auto;
+    }
+    .rank {
+        margin: 15px 0 5px;
+        font-size: 14px;
+        color: #ff5d30;
+    }
+    .stars img {
+        width: 22px;
+    }
+    .name {
+        margin-top: 12px;
+        font-size: 18px;
+        font-weight: bold;
+        color: #061a44;
+    }
+    .group {
+        font-size: 13px;
+        color: gray;
+    }
+
+    /* POINTS */
+    .points {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px;
+    }
+    .coin-box {
+        background: #ff7a50;
+        padding: 12px 25px;
+        border-radius: 12px;
+        color: #fff;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+        font-size: 15px;
+    }
+</style>
+</head>
+<body>
+
+<div class="header">
+    <img src="logo.png" alt="Mars Logo" />
+
+    <div class="nav">
+        <div class="nav-btn">🏠 Home</div>
+        <div class="nav-btn">📘 Learning</div>
+        <div class="nav-btn">🛒 Shop</div>
+    </div>
+
+  
+       <button class="nav-btn logout">Log out</button>
+  
+</div>
+
+<div class="center">
+    <div class="card">
+        <img class="avatar" src="character.png" alt="Avatar" />
+        <div class="rank">Darajalar</div>
+
+        <div class="stars">
+            ⭐️ ⭐️ ⭐️ ⭐️ ⭐️
+        </div>
+
+        <div class="name">Abdulloh Abdullayev</div>
+        <div class="group">DS - 713 | Fayzulla Davronov</div>
+
+        <div class="points">
+            <div class="coin-box">🪙 428</div>
+            <div class="coin-box">📦 428</div>
+        </div>
+    </div>
+</div>
+<script src="./js/dashboard.js"></script>
+</body>
+</html>
+    

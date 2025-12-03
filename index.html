@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MARS Login</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f7f7f7;
+    }
+    .header {
+        width: 100%;
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-sizing: border-box;
+        border-bottom: 1px solid #eee;
+    }
+    .header img {
+        height: 30px;
+    }
+    .lang {
+        display: flex;
+        align-items: center;
+        font-size: 18px;
+        gap: 8px;
+    }
+    .container {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-top: 60px;
+    }
+    .card {
+        background: #fff;
+        width: 400px;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+    .card img {
+        height: 35px;
+        margin-bottom: 10px;
+    }
+    .offer {
+        color: #ff6f47;
+        font-size: 14px;
+        text-align: right;
+        margin-bottom: 10px;
+    }
+    h2 {
+        margin-bottom: 25px;
+        font-size: 26px;
+        color: #0b1b59;
+    }
+    .switch {
+        display: flex;
+        background: #f0f0f0;
+        padding: 5px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+    }
+    .switch button {
+        flex: 1;
+        background: none;
+        border: none;
+        padding: 10px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+    }
+    .switch .active {
+        background: #fff;
+        font-weight: bold;
+    }
+    input {
+        width: 100%;
+        padding: 12px;
+        margin-top: 12px;
+        border-radius: 10px;
+        border: 1px solid #ccc;
+        font-size: 15px;
+        box-sizing: border-box;
+    }
+    .qr-text {
+        margin: 12px 0;
+        font-size: 14px;
+        color: #666;
+    }
+    .submit-btn {
+        width: 150px;
+        background: #ff8f72;
+        color: #fff;
+        border: none;
+        padding: 12px;
+        border-radius: 12px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    .eye{
+        position: absolute;
+        top: 300px;
+        right: 50px;
+        width: 30px;
+        height: 20px;
+        cursor: pointer;
+    }
+
+    .card{
+        position: relative;
+    }
+
+    .xato{
+        color: red;
+        display: none;
+    }
+</style>
+</head>
+<body>
+
+<div class="header">
+    <img src="logo.png" alt="Mars Logo" />
+    <div class="lang">🌐 O'z'b</div>
+</div>
+
+<div class="container">
+    <div class="card">
+        <img src="logo.png" alt="Mars" />
+        <div class="offer">Offerta imzolash ⮞</div>
+        <h2>Spacega xush kelibsiz</h2>
+
+        <div class="switch">
+            <button class="active">O’quvchiman</button>
+            <button>Ota-onaman</button>
+        </div>
+
+        <input class="idd" type="text" placeholder="Modme Id or Phone number" />
+        <input class="pass" type="password" placeholder="Password" />
+        <img class="eye" src="./Eye.png" alt="">
+        <p class="xato">Xato id yoki parol yozdingiz!</p>
+
+        <div class="qr-text">QR code orqali kirish</div>
+        
+        <button class="submit-btn">Tasdiqlash</button>
+    </div>
+</div>
+
+<script src="./js/main.js"></script>
+</body>
+</html>
